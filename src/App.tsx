@@ -1,6 +1,7 @@
 
 import { BentoGrid } from './components/BentoGrid';
 import { Command } from 'lucide-react';
+import { RotatingText } from './components/RotatingText';
 
 function App() {
   return (
@@ -14,9 +15,9 @@ function App() {
         </div>
 
         <div className="max-w-2xl">
-          <h1 className="text-5xl md:text-6xl font-bold tracking-tight text-gray-900 dark:text-white mb-6">
-            Crafted with <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-600">Intention.</span>
-          </h1>
+          <div className="mb-6">
+            <RotatingText />
+          </div>
           <p className="text-xl text-gray-500 dark:text-gray-400 leading-relaxed">
             A collection of 12 micro-apps designed to enhance your digital well-being.
             Simple, beautiful, and built for the modern web.
