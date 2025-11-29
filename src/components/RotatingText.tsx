@@ -37,15 +37,15 @@ export const RotatingText: React.FC = () => {
     const prefix = textParts.join(' ');
 
     return (
-        <div className="h-20 md:h-24 overflow-hidden flex items-center">
+        <div className="h-20 md:h-24 overflow-hidden flex items-center relative">
             <AnimatePresence mode="wait">
                 <motion.h1
                     key={index}
-                    initial={{ y: 40, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    exit={{ y: -40, opacity: 0 }}
-                    transition={{ duration: 0.5, ease: "easeOut" }}
-                    className="text-5xl md:text-6xl font-bold tracking-tight text-gray-900 dark:text-white"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-5xl md:text-6xl font-bold tracking-tight text-gray-900 dark:text-white whitespace-nowrap"
                 >
                     {prefix} <span className={`text-transparent bg-clip-text bg-gradient-to-r ${currentWord.gradient}`}>{suffix}</span>
                 </motion.h1>

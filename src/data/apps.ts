@@ -1,4 +1,4 @@
-import { Anchor, Aperture, Archive, Award, Bell, Bluetooth, Book, Image, Receipt } from 'lucide-react';
+import { Anchor, Aperture, Archive, Award, Bell, Bluetooth, Gamepad2, Image, Receipt, Shirt } from 'lucide-react';
 
 export interface AppData {
   id: string;
@@ -24,12 +24,13 @@ export const apps: AppData[] = [
   },
   {
     id: '2',
-    title: 'Nebula Note',
-    description: 'AI-powered note-taking that connects your thoughts.',
-    category: 'Productivity',
-    icon: Book,
-    color: 'bg-purple-500',
+    title: 'Snake Game',
+    description: 'Classic Snake game with a modern twist.',
+    category: 'Games',
+    icon: Gamepad2,
+    color: 'bg-green-500',
     size: 'small',
+    url: 'https://snake.theleadapps.com',
   },
   {
     id: '3',
@@ -70,12 +71,13 @@ export const apps: AppData[] = [
   },
   {
     id: '7',
-    title: 'Prisma',
-    description: 'Advanced photo editor with neural filters.',
+    title: 'Halloween Clothes Changer',
+    description: 'Instantly try on spooky Halloween costumes with AI.',
     category: 'Photo & Video',
-    icon: Aperture,
-    color: 'bg-pink-500',
+    icon: Shirt,
+    color: 'bg-orange-500',
     size: 'large',
+    url: 'https://halloween.theleadapps.com/',
   },
   {
     id: '8',
