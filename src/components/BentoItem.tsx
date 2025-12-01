@@ -47,6 +47,19 @@ export const BentoItem: React.FC<BentoItemProps> = ({ app }) => {
                 </div>
             </div>
 
+            {/* Halloween Decorations for ID 7 */}
+            {app.id === '7' && (
+                <>
+                    <div className="absolute -top-4 -right-4 text-6xl opacity-20 rotate-12 pointer-events-none select-none">
+                        🕸️
+                    </div>
+                    <div className="absolute bottom-2 right-2 text-4xl opacity-80 pointer-events-none select-none animate-bounce" style={{ animationDuration: '3s' }}>
+                        🎃
+                    </div>
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-gradient-to-tr from-orange-500/10 to-purple-900/20 pointer-events-none mix-blend-overlay" />
+                </>
+            )}
+
             {/* Subtle gradient overlay for depth */}
             <div className="absolute inset-0 bg-gradient-to-br from-transparent to-black/5 dark:to-black/20 pointer-events-none" />
         </motion.a>
